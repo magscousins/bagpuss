@@ -14,10 +14,10 @@ Imports:
     readr,
     stringr,
     tibble,
-    tidyr
+    tidyr,
+    testthat
 Suggests:
     devtools,
-    renv,
-    testthat
+    renv
 Config/testthat/edition: 3
 RoxygenNote: 7.3.2
