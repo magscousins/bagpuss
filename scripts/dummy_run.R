@@ -1,4 +1,4 @@
 #!/usr/bin/env Rscript
 
-library(bagpuss)
+pkgload::load_all(".", quiet = TRUE)
 bagpuss::dummy()
