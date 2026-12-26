@@ -1,0 +1,57 @@
+{
+	"name": "Bagpuss",
+	"image": "ghcr.io/magscousins/bagpuss:latest",
+	"customizations": {
+		"vscode": {
+			"extensions": [
+				"bierner.markdown-mermaid",
+				"james-yu.latex-workshop",
+				"mechatroner.rainbow-csv",
+				"RDebugger.r-debugger",
+				"reditorsupport.r",
+				"streetsidesoftware.code-spell-checker",
+				"tamasfe.even-better-toml"
+			],
+			"settings": {
+				"editor.rulers": [
+					80
+				],
+				"files.exclude": {
+					"**/__pycache__": true,
+					"**/*.aux": true,
+					"**/*.nav": true,
+					"**/.pytest_cache": true,
+					"**/.ruff_cache": true,
+					"**/*.egg-info": true,
+					"**/*.pyc": true,
+					"**/data/**": true
+				},
+				"files.watcherExclude": {
+					"**/__pycache__": true,
+					"**/*.aux": true,
+					"**/*.nav": true,
+					"**/.pytest_cache": true,
+					"**/.ruff_cache": true,
+					"**/*.egg-info": true,
+					"**/*.pyc": true,
+					"**/.venv/**": true,
+					"**/data/**": true
+				},
+				"search.exclude": {
+					"**/__pycache__": true,
+					"**/*.aux": true,
+					"**/*.nav": true,
+					"**/.pytest_cache": true,
+					"**/.ruff_cache": true,
+					"**/*.egg-info": true,
+					"**/*.pyc": true,
+					"**/.venv/**": true,
+					"**/data/**": true
+				},
+				"files.eol": "\n",
+				"editor.formatOnSave": true
+			}
+		}
+	},
+	"postCreateCommand": ". ./.devcontainer/post-create.sh | tee /tmp/post-create-log.txt"
+}

@@ -1,0 +1,13 @@
+[project]
+site_name = "Statistics"
+site_description = "Statistics with R."
+docs_dir = "docs"
+site_dir = "docs_site"
+
+[project.theme]
+logo = "assets/images/logo.webp"
+
+[project.markdown_extensions]
+pymdownx.superfences.custom_fences = [
+  { name = "mermaid", class = "mermaid", format = "pymdownx.superfences.fence_code_format" },
+]

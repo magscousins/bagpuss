@@ -1,0 +1,15 @@
+^renv$
+^data/
+^.cache/
+^.github/
+^.vscode/
+^renv/
+^renv\.lock$
+^requirements\.txt$
+^reports$
+^.*\.Rproj$
+^.venv
+^\.Rproj\.user$
+^LICENSE\.md$
+^scripts/
+^tests/

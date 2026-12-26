@@ -1,0 +1,20 @@
+Package: bagpuss
+Title: Beavers and Botany
+Version: 0.0.1
+Authors@R:
+    person("Mags", "Cousins", , "magscousins@hotmail.com",
+    role = c("aut", "cre")
+Description: R Statistics
+License: MIT + file LICENSE
+Encoding: UTF-8
+Depends: R (>= 4.4)
+Imports:
+    devtools,
+    dplyr,
+    ggplot2,
+    readr,
+    renv,
+    stringr,
+    tibble,
+    tidyr
+RoxygenNote: 7.3.2
