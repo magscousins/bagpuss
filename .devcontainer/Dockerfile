@@ -5,15 +5,15 @@ FROM ghcr.io/rocker-org/devcontainer/tidyverse:4.6
 # Often UV is installed using parts copied from the UV docker image, but this
 # approach is more reliable for different base images.
 RUN curl -LsSf https://astral.sh/uv/install.sh | sh \
-    && cp /root/.local/bin/uv /usr/local/bin/uv \
-    && cp /root/.local/bin/uvx /usr/local/bin/uvx \
+ && cp /root/.local/bin/uv /usr/local/bin/uv \
+ && cp /root/.local/bin/uvx /usr/local/bin/uvx
 
 # Install LaTeX and packages to support the R packages.
 RUN apt-get --quiet update \
-    && apt-get install --assume-yes texlive-latex-extra texlive-extra-utils latexmk \
-    && apt-get install --assume-yes libgdal-dev libgeos-dev libproj-dev libtbb-dev libuv1 gdal-bin \
-    && apt-get clean \
-    && rm -rf /var/lib/apt/lists/*
+ && apt-get install --assume-yes texlive-latex-extra texlive-extra-utils latexmk \
+ && apt-get install --assume-yes libgdal-dev libgeos-dev libproj-dev libtbb-dev libuv1 gdal-bin \
+ && apt-get clean \
+ && rm -rf /var/lib/apt/lists/*
 
 # # Pre populate the renv cache with the packages we need.
 # ENV RENV_PATHS_CACHE=/opt/renv/cache
