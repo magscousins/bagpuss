@@ -11,6 +11,11 @@ lock:  # Install packages, generate package documentation, and snapshot renv.loc
 publish: # Build the documentation for publishing.
 	uvx --from zensical zensical build
 
+.PHONY: r # because there is a directory called r.
+r:  # Run Rstudio server
+	@echo "http://127.0.0.1:8787/"
+	sudo rserver --server-daemonize=0
+
 test: renv # Run the R tests.
 	R -e 'pkgload::load_all(); testthat::test_dir("tests/testthat")'
 
