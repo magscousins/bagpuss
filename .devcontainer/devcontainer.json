@@ -23,8 +23,7 @@
 					"**/.pytest_cache": true,
 					"**/.ruff_cache": true,
 					"**/*.egg-info": true,
-					"**/*.pyc": true,
-					"**/data/**": true
+					"**/*.pyc": true
 				},
 				"files.watcherExclude": {
 					"**/__pycache__": true,
@@ -34,8 +33,7 @@
 					"**/.ruff_cache": true,
 					"**/*.egg-info": true,
 					"**/*.pyc": true,
-					"**/.venv/**": true,
-					"**/data/**": true
+					"**/.venv/**": true
 				},
 				"search.exclude": {
 					"**/__pycache__": true,
@@ -45,8 +43,7 @@
 					"**/.ruff_cache": true,
 					"**/*.egg-info": true,
 					"**/*.pyc": true,
-					"**/.venv/**": true,
-					"**/data/**": true
+					"**/.venv/**": true
 				},
 				"files.eol": "\n",
 				"editor.formatOnSave": true
