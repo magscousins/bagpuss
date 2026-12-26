@@ -1,4 +1,8 @@
 {
+    "r.executablePath": "R",
+    "r.consolePath": "radian",
+    "r.bracketedPaste": true,
+    "r.useRenvLibPath": true,
     "editor.rulers": [
         80
     ],
