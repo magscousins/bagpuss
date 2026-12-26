@@ -17,6 +17,7 @@
 				"r.consolePath": "radian",
 				"r.bracketedPaste": true,
 				"r.useRenvLibPath": true,
+				"r.source.focus": "terminal",
 				"editor.rulers": [
 					80
 				],
