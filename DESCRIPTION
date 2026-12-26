@@ -1,5 +1,5 @@
 Package: bagpuss
-Title: Beavers and Botany
+Title: R Statistics
 Version: 0.0.1
 Authors@R:
     person("Mags", "Cousins", , "magscousins@hotmail.com",
@@ -9,12 +9,15 @@ License: MIT + file LICENSE
 Encoding: UTF-8
 Depends: R (>= 4.4)
 Imports:
-    devtools,
     dplyr,
     ggplot2,
     readr,
-    renv,
     stringr,
     tibble,
     tidyr
+Suggests:
+    devtools,
+    renv,
+    testthat
+Config/testthat/edition: 3
 RoxygenNote: 7.3.2

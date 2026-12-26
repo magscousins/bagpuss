@@ -12,10 +12,10 @@ RUN apt-get --quiet update \
     && apt-get clean \
     && rm -rf /var/lib/apt/lists/*
 
-# Pre populate the renv cache with the packages we need.
-ENV RENV_PATHS_CACHE=/opt/renv/cache
-COPY renv.lock renv.lock
-RUN R -e "install.packages('renv'); renv::restore()"
+# # Pre populate the renv cache with the packages we need.
+# ENV RENV_PATHS_CACHE=/opt/renv/cache
+# COPY renv.lock renv.lock
+# RUN R -e "install.packages('renv'); renv::restore()"
 
 # Add labels for GitHub packages.
 LABEL org.opencontainers.image.source=https://github.com/magscousins/bagpuss
