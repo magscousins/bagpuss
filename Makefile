@@ -11,15 +11,6 @@ lock:  # Install the packages in the DESCRIPTION and snapshot for the renv.lock
 publish: # Build the documentation for publishing.
 	uvx --from zensical zensical build
 
-.PHONY: r # because there is a directory called r.
-r:  # Run Rstudio server
-	@echo "https://127.0.0.1:8787/"
-	sudo su - rstudio -c 'rserver'
-
-.PHONY: renv # because there is a directory called renv.
-renv:  # Setup the renv.
-	R -e "install.packages('renv'); renv::restore();"
-
 test: renv # Run the R tests.
 	R -e "devtools::test()"
 
