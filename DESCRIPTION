@@ -18,6 +18,5 @@ Imports:
     testthat
 Suggests:
     devtools,
-    renv
-Config/testthat/edition: 3
-RoxygenNote: 7.3.2
+    renv,
+    roxygen2
