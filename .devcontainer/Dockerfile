@@ -1,9 +1,12 @@
 # Get a Rocker image (without LaTeX).
 FROM ghcr.io/rocker-org/devcontainer/tidyverse:4.6
 
-# Install uv for everyone not just the current user.
+# Install uv and uvx for everyone not just the current user.
+# Often UV is installed using parts copied from the UV docker image, but this
+# approach is more reliable for different base images.
 RUN curl -LsSf https://astral.sh/uv/install.sh | sh \
-    && cp /root/.local/bin/uv /usr/local/bin/uv
+    && cp /root/.local/bin/uv /usr/local/bin/uv \
+    && cp /root/.local/bin/uvx /usr/local/bin/uvx \
 
 # Install LaTeX and packages to support the R packages.
 RUN apt-get --quiet update \
