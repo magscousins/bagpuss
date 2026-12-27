@@ -1,8 +1,9 @@
 #!/usr/bin/env Rscript
 
+pkgload::load_all(quiet = TRUE)
+
 data_path <- file.path(
-  "data",
-  "external",
+  bagpuss::config$data$external,
   "year=2014",
   "myxas_glutinosa_at_lake_tegid.csv"
 )

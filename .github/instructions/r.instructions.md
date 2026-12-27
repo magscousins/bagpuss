@@ -12,3 +12,7 @@ applyTo: "**/*.R"
 - Use `@export` only for functions that are part of the public API.
 - Regenerate package documentation with roxygen2 after changing function
   documentation. Do not edit generated files in `man/` or `NAMESPACE` by hand.
+- Structure tests with `# ARRANGE`, `# ACT`, and `# ASSERT` sections, in that
+  order.
+- In scripts, do not `source()` files from the package. Load the package with
+  `pkgload::load_all()` instead.
