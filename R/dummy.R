@@ -2,6 +2,6 @@
 #'
 #' @export
 dummy <- function() {
-    # Return the message.
-    "This is an R dummy."
+  # Return the message.
+  "This is an R dummy."
 }

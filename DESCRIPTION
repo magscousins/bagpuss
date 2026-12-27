@@ -18,6 +18,8 @@ Imports:
     testthat
 Suggests:
     devtools,
+    lintr,
     renv,
-    roxygen2
+    roxygen2,
+    styler
 Config/roxygen2/version: 8.1.2

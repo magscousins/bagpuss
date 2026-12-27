@@ -2,7 +2,7 @@
 
 data_path <- file.path(
   "data",
-  "raw",
+  "external",
   "year=2014",
   "myxas_glutinosa_at_lake_tegid.csv"
 )
@@ -40,7 +40,7 @@ if (any(target_matches != 1)) {
 }
 selected_rows <- match(target_dates, survey_data[[date_column]])
 if (!all(vapply(survey_data[sample_columns], is.numeric, logical(1))) ||
-    !is.numeric(survey_data[[total_column]])) {
+  !is.numeric(survey_data[[total_column]])) {
   stop("Sample counts and total counts must be numeric.")
 }
 

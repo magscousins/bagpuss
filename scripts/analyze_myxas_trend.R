@@ -2,7 +2,7 @@
 
 data_path <- file.path(
   "data",
-  "raw",
+  "external",
   "year=2014",
   "myxas_glutinosa_at_lake_tegid.csv"
 )
@@ -32,7 +32,7 @@ if (nrow(survey_data) < 3) {
 
 survey_dates <- survey_data[[date_column]]
 if (anyNA(survey_dates) ||
-    any(!grepl("^[A-Za-z]{3}-[0-9]{2}$", survey_dates))) {
+  any(!grepl("^[A-Za-z]{3}-[0-9]{2}$", survey_dates))) {
   stop("Survey dates must use the format 'Mon-YY'.")
 }
 
@@ -47,7 +47,7 @@ if (anyDuplicated(survey_year)) {
 }
 
 if (!all(vapply(survey_data[sample_columns], is.numeric, logical(1))) ||
-    !is.numeric(survey_data[[total_column]])) {
+  !is.numeric(survey_data[[total_column]])) {
   stop("Sample counts and total counts must be numeric.")
 }
 

@@ -19,5 +19,10 @@ r:  # Run Rstudio server
 test: renv # Run the R tests.
 	R -e 'pkgload::load_all(); testthat::test_dir("tests/testthat")'
 
+.PHONY: check
+check: # Format, lint, and test R code.
+	Rscript scripts/check.R
+	$(MAKE) test
+
 dummy: # Run the dummy function.
 	Rscript scripts/dummy_run.R
