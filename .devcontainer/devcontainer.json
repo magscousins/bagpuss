@@ -63,7 +63,10 @@
 			"label": "Rstudio",
 			"requireLocalPort": true,
 			"onAutoForward": "openBrowser"
-		},
+		}
 	},
-	"postCreateCommand": ". ./.devcontainer/post-create.sh | tee /tmp/post-create-log.txt"
+	"postCreateCommand": ". ./.devcontainer/post-create.sh | tee /tmp/post-create-log.txt",
+	"containerEnv": {
+		"RepositoryName": "bagpuss"
+	}
 }
