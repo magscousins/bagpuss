@@ -13,7 +13,7 @@ publish: # Build the documentation for publishing.
 
 .PHONY: r # because there is a directory called r.
 r:  # Run Rstudio server
-	@echo "http://127.0.0.1:8787/"
+	@echo "http://localhost:8787/"
 	sudo rserver --server-daemonize=0
 
 test: renv # Run the R tests.
