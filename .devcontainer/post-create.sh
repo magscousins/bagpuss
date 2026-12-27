@@ -21,7 +21,7 @@ EOF'
 
 # Restart the rserver with sudo otherwise it won't run for the rstudio user (dunno why).
 sudo rserver
-sleep 1
+sleep 2
 sudo pkill rserver
 
 # Ensure git in RStudio sees the directory as safe
