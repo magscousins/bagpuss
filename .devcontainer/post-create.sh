@@ -19,11 +19,6 @@ session-default-working-dir=/workspaces/$RepositoryName
 session-default-new-project-dir=/workspaces/$RepositoryName
 EOF'
 
-# Restart the rserver with sudo otherwise it won't run for the rstudio user (dunno why).
-sudo rserver
-sleep 2
-sudo pkill rserver
-
 # Ensure git in RStudio sees the directory as safe
 git config --global --add safe.directory /workspaces
 # Also don't sign the commits because RStudio can't seem to manage this.

@@ -82,7 +82,8 @@
 			"onAutoForward": "openBrowser"
 		}
 	},
-	"postCreateCommand": ". ./.devcontainer/post-create.sh | tee /tmp/post-create-log.txt",
+	"postCreateCommand": "sh ./.devcontainer/post-create.sh | tee /tmp/post-create-log.txt",
+	"postStartCommand": "sh ./.devcontainer/post-start.sh | tee /tmp/post-start-log.txt",
 	"containerEnv": {
 		"RepositoryName": "bagpuss"
 	}
