@@ -1,3 +1,4 @@
+pkgload::load_all()
 paths <- c("R", "scripts", "tests")
 
 for (path in paths) {
